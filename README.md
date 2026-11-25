@@ -14,6 +14,8 @@
 
 [**`bib孟子.html`**](bib孟子.html) Sakura's Mencius Readings.
 
+[**`bib小樱子.html`**](bib小樱子.html) Ms. Sakura's Scriptures.
+
 [**`bib姚先生.html`**](bib姚先生.html) Mr. Yao Teachings.
 
 [**`suan.html`**](suan.html) Sakura's Sutra of Computation.
